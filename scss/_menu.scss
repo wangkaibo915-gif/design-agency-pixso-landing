@@ -1,0 +1,7 @@
+@media (max-width: 900px) {
+  .menu-toggle { display: block; }
+  .main-nav { display: none; position: absolute; top: 76px; left: 0; right: 0; background: #fff; padding: 24px; box-shadow: 0 14px 30px #144d2630; border-radius: 15px; align-items: stretch; gap: 20px; flex-direction: column; }
+  .main-nav.is-open { display: flex; }
+  .main-nav .nav-register { margin-left: 0; text-align: center; }
+  .main-nav .nav-login { text-align: center; }
+}
